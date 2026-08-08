@@ -13,7 +13,7 @@ Two from-scratch NumPy implementations built as coursework, cleaned up for refer
 ## Naive Bayes
 **Method:** MAP estimation of P(word | class) under a Beta(2,2) prior on each
 Bernoulli parameter; classification via log-posterior comparison.
-**Result:** test classification error = [X]%
+**Result:** test classification error = 0.3607%
 
 ## Time Series (OLS vs SGD)
 **Setup:** predicts next timestep from the D previous timesteps, D=10.
@@ -21,13 +21,11 @@ Bernoulli parameter; classification via log-posterior comparison.
 by design, to make the OLS-vs-SGD timing comparison direct.
 | Method | Test MSE | Fit time |
 |---|---|---|
-| OLS (closed-form) | [X] | [X]s |
-| SGD (20 epochs)   | [X] | [X]s |
+| OLS (closed-form) | 0.24768574933729642 | 0.0026374580338597298s |
+| SGD (20 epochs)   | 0.34204075180641574 | 3.3247044580057263s |
 
 ## Data
-Not included in this repo. [Either: "Sourced from the Jena Climate dataset,
-available at <link>." OR: "This was coursework data; contact me if you'd like
-to see it run."]
+Not included in this repo. 
 
 ## Running it
 ```bash
